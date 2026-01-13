@@ -1,0 +1,7 @@
+numpy - for numerical computations
+pandas - for data manipulation and analysis
+matplotlib - for data visualization
+seaborn - for statistical data visualization
+scikit-learn - for machine learning algorithms and preprocessing
+joblib - for saving and loading machine learning models
+streamlit - for building interactive web applications
